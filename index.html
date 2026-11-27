@@ -4,159 +4,208 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Shazaib Sarwar - Indie Game Developer</title>
-  <meta name="description" content="Puzzle games by Shazaib Sarwar: Clear the Lane, Pourlore, Triple Tile Garden, BlockyBlock and more. Google Play links and privacy policies.">
-  <meta name="theme-color" content="#120a3c">
+  <meta name="description" content="Calm puzzle games by Shazaib Sarwar: Clear the Lane, Pourlore, Triple Tile Garden, BlockyBlock and more. Google Play links and privacy policies.">
+  <meta name="theme-color" content="#0c0726">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Shazaib Sarwar - Mobile Game Developer">
-  <meta property="og:description" content="Puzzle games for your phone.">
+  <meta property="og:description" content="Calm puzzle games, made for your phone.">
   <meta property="og:url" content="https://shazaibsarwar.github.io/">
+  <meta property="og:image" content="https://shazaibsarwar.github.io/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js" defer></script>
 </head>
 <body>
-  <header class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <h1>Shazaib Sarwar</h1>
-        <p class="role">Mobile Game Developer</p>
-        <p class="lede">Puzzle games for your phone. Pick a tile to see the game.</p>
-      </div>
+  <a class="skip" href="#games">Skip to the games</a>
 
-      <nav class="board" aria-label="Games">
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a class="brand" href="#top"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="26" height="26" rx="9" fill="#a47bff"/><rect x="34" y="4" width="26" height="26" rx="9" fill="#ff8cae"/><rect x="4" y="34" width="26" height="26" rx="9" fill="#4fd1a5"/><rect x="34" y="34" width="26" height="26" rx="9" fill="#5aa9ff"/></svg><span>Shazaib Sarwar</span></a>
+      <nav aria-label="Main">
         <ul>
-          <li><a href="#clear-the-lane"><img src="assets/img/clear-the-lane-icon.webp" alt="" width="320" height="320"><span>Clear the Lane</span></a></li>
-          <li><a href="#pourlore"><img src="assets/img/pourlore-icon.webp" alt="" width="320" height="320"><span>Pourlore</span></a></li>
-          <li><a href="#triple-tile-garden"><img src="assets/img/triple-tile-garden-icon.webp" alt="" width="320" height="320"><span>Triple Tile Garden</span></a></li>
-          <li><a href="#blockyblock"><img src="assets/img/blockyblock-icon.webp" alt="" width="320" height="320"><span>BlockyBlock</span></a></li>
-          <li><a href="#block-shelf"><img src="assets/img/block-shelf-icon.webp" alt="" width="320" height="320"><span>Block Shelf</span></a></li>
-          <li><a href="#color-flow"><img src="assets/img/color-flow-icon.webp" alt="" width="320" height="320"><span>Color Flow</span></a></li>
-          <li><a href="#ant-feast"><img src="assets/img/ant-feast-icon.webp" alt="" width="320" height="320"><span>Ant Feast</span></a></li>
+          <li><a href="#games">Games</a></li>
+          <li class="wide-only"><a href="#soon">Coming soon</a></li>
+          <li><a class="nav-cta" href="#contact">Contact</a></li>
         </ul>
       </nav>
+      <button class="motion-toggle" type="button" hidden></button>
     </div>
   </header>
 
-  <main>
-    <section class="game lane" id="clear-the-lane" aria-labelledby="lane-title">
-      <div class="wrap game-grid">
-        <div class="game-copy">
-          <img class="app-icon" src="assets/img/clear-the-lane-icon.webp" alt="" width="320" height="320" loading="lazy">
-          <h2 id="lane-title">Clear the Lane: Snake Puzzle</h2>
-          <p>Tap arrows to slide them out. Calm logic puzzles, no dead ends. Play offline.</p>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <video muted loop playsinline preload="none" data-wide="assets/video/showreel-wide.mp4" data-tall="assets/video/showreel-tall.mp4"></video>
+      </div>
+      <div class="wrap hero-body">
+        <div class="hero-copy">
+          <h1 id="hero-title">Calm puzzle games, made for your phone.</h1>
+          <p>Shazaib Sarwar is a mobile game developer. Four puzzle games are on Google Play now, and three more are coming soon.</p>
           <div class="actions">
-            <a class="play" href="https://play.google.com/store/apps/details?id=com.shazaib.clearthelane"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4c0 .9 1 1.5 1.8 1l11.3-7.2c.7-.4.7-1.5 0-2L8.8 3.8C8 3.300 7 3.900 7 4.800Z"/></svg>Get it on Google Play</a>
+            <a class="button primary" href="#games">Explore the games<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="button ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <nav class="dock" aria-label="All games">
+          <ul>
+            <li><a href="#clear-the-lane" aria-label="Clear the Lane" title="Clear the Lane"><img src="assets/img/clear-the-lane-icon.webp" alt="" width="320" height="320" loading="lazy"></a></li>
+            <li><a href="#pourlore" aria-label="Pourlore" title="Pourlore"><img src="assets/img/pourlore-icon.webp" alt="" width="320" height="320" loading="lazy"></a></li>
+            <li><a href="#triple-tile-garden" aria-label="Triple Tile Garden" title="Triple Tile Garden"><img src="assets/img/triple-tile-garden-icon.webp" alt="" width="320" height="320" loading="lazy"></a></li>
+            <li><a href="#blockyblock" aria-label="BlockyBlock" title="BlockyBlock"><img src="assets/img/blockyblock-icon.webp" alt="" width="320" height="320" loading="lazy"></a></li>
+            <li><a href="#block-shelf" aria-label="Block Shelf (coming soon)" title="Block Shelf (coming soon)"><img src="assets/img/block-shelf-icon.webp" alt="" width="320" height="320" loading="lazy"><span class="soon-dot" aria-hidden="true"></span></a></li>
+            <li><a href="#color-flow" aria-label="Color Flow (coming soon)" title="Color Flow (coming soon)"><img src="assets/img/color-flow-icon.webp" alt="" width="320" height="320" loading="lazy"><span class="soon-dot" aria-hidden="true"></span></a></li>
+            <li><a href="#ant-feast" aria-label="Ant Feast (coming soon)" title="Ant Feast (coming soon)"><img src="assets/img/ant-feast-icon.webp" alt="" width="320" height="320" loading="lazy"><span class="soon-dot" aria-hidden="true"></span></a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <section class="games" id="games" aria-labelledby="games-title">
+      <div class="wrap section-head" data-reveal>
+        <h2 id="games-title">Play them today</h2>
+        <p>Free on Google Play. Pick a board and start clearing it.</p>
+      </div>
+      <nav class="tabs" aria-label="Released games">
+        <ul>
+          <li><a href="#clear-the-lane" data-tab="clear-the-lane"><img src="assets/img/clear-the-lane-icon.webp" alt="" width="320" height="320" loading="lazy"><span>Clear the Lane</span></a></li>
+          <li><a href="#pourlore" data-tab="pourlore"><img src="assets/img/pourlore-icon.webp" alt="" width="320" height="320" loading="lazy"><span>Pourlore</span></a></li>
+          <li><a href="#triple-tile-garden" data-tab="triple-tile-garden"><img src="assets/img/triple-tile-garden-icon.webp" alt="" width="320" height="320" loading="lazy"><span>Triple Tile Garden</span></a></li>
+          <li><a href="#blockyblock" data-tab="blockyblock"><img src="assets/img/blockyblock-icon.webp" alt="" width="320" height="320" loading="lazy"><span>BlockyBlock</span></a></li>
+        </ul>
+      </nav>
+    <article class="feature game-clear-the-lane" id="clear-the-lane" data-game="clear-the-lane" aria-labelledby="clear-the-lane-title">
+      <div class="wrap feature-grid">
+        <div class="film">
+          <video muted loop playsinline preload="none" width="720" height="900" poster="assets/video/clear-the-lane.webp" data-src="assets/video/clear-the-lane.mp4" aria-label="Clear the Lane: Snake Puzzle gameplay"></video>
+        </div>
+        <div class="feature-copy" data-reveal>
+          <img class="app-icon" src="assets/img/clear-the-lane-icon.webp" alt="" width="320" height="320" loading="lazy">
+          <h2 id="clear-the-lane-title">Clear the Lane: Snake Puzzle</h2>
+          <p>Tap arrows to slide them out. Calm logic puzzles, no dead ends. Play offline.</p>
+          <ul class="facts"><li>150 levels</li><li>Plays offline</li><li>No timers</li></ul>
+          <div class="actions">
+            <a class="button play" href="https://play.google.com/store/apps/details?id=com.shazaib.clearthelane"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4c0 .9 1 1.500 1.8 1l11.3-7.2c.7-.4.7-1.5 0-2L8.800 3.8C8 3.3 7 3.9 7 4.8Z"/></svg>Get it on Google Play</a>
             <a class="policy" href="/clearthelane-privacy/">Privacy policy<span class="sr-only"> for Clear the Lane</span></a>
           </div>
         </div>
-        <div class="shots">
-          <img src="assets/img/clear-the-lane-1.webp" alt="Clear the Lane level 12: coloured arrows winding across a light board" width="600" height="1144" loading="lazy">
-          <img src="assets/img/clear-the-lane-2.webp" alt="The same level in dark mode" width="600" height="1144" loading="lazy">
-        </div>
       </div>
-    </section>
-
-    <section class="game pour flip" id="pourlore" aria-labelledby="pour-title">
-      <div class="wrap game-grid">
-        <div class="game-copy">
+    </article>
+    <article class="feature game-pourlore flip" id="pourlore" data-game="pourlore" aria-labelledby="pourlore-title">
+      <div class="wrap feature-grid">
+        <div class="film">
+          <video muted loop playsinline preload="none" width="720" height="900" poster="assets/video/pourlore.webp" data-src="assets/video/pourlore.mp4" aria-label="Pourlore: Potion Sort gameplay"></video>
+        </div>
+        <div class="feature-copy" data-reveal>
           <img class="app-icon" src="assets/img/pourlore-icon.webp" alt="" width="320" height="320" loading="lazy">
-          <h2 id="pour-title">Pourlore: Potion Sort</h2>
+          <h2 id="pourlore-title">Pourlore: Potion Sort</h2>
           <p>A relaxing and magical potion-sorting puzzle game.</p>
+          <ul class="facts"><li>Hundreds of levels</li><li>Plays offline</li><li>No timers</li></ul>
           <div class="actions">
-            <a class="play" href="https://play.google.com/store/apps/details?id=com.shazaib.pourlore"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4c0 .9 1 1.5 1.8 1l11.3-7.2c.7-.4.7-1.5 0-2L8.8 3.8C8 3.300 7 3.900 7 4.800Z"/></svg>Get it on Google Play</a>
+            <a class="button play" href="https://play.google.com/store/apps/details?id=com.shazaib.pourlore"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4c0 .9 1 1.500 1.8 1l11.3-7.2c.7-.4.7-1.5 0-2L8.800 3.8C8 3.3 7 3.9 7 4.8Z"/></svg>Get it on Google Play</a>
             <a class="policy" href="/pourlore-privacy/">Privacy policy<span class="sr-only"> for Pourlore</span></a>
           </div>
         </div>
-        <div class="shots">
-          <img src="assets/img/pourlore-1.webp" alt="Pourlore level with shelves of layered potion bottles being poured" width="600" height="1067" loading="lazy">
-          <img src="assets/img/pourlore-2.webp" alt="Pourlore home screen with a Play button and three potion bottles" width="600" height="1067" loading="lazy">
-        </div>
       </div>
-    </section>
-
-    <section class="game garden" id="triple-tile-garden" aria-labelledby="garden-title">
-      <div class="wrap game-grid">
-        <div class="game-copy">
+    </article>
+    <article class="feature game-triple-tile-garden" id="triple-tile-garden" data-game="triple-tile-garden" aria-labelledby="triple-tile-garden-title">
+      <div class="wrap feature-grid">
+        <div class="film">
+          <video muted loop playsinline preload="none" width="720" height="900" poster="assets/video/triple-tile-garden.webp" data-src="assets/video/triple-tile-garden.mp4" aria-label="Triple Tile Garden gameplay"></video>
+        </div>
+        <div class="feature-copy" data-reveal>
           <img class="app-icon" src="assets/img/triple-tile-garden-icon.webp" alt="" width="320" height="320" loading="lazy">
-          <h2 id="garden-title">Triple Tile Garden</h2>
+          <h2 id="triple-tile-garden-title">Triple Tile Garden</h2>
           <p>Match three tiles, clear relaxing puzzles, and explore 1,000 garden levels.</p>
+          <ul class="facts"><li>1,000 levels</li><li>50 themed worlds</li><li>Four boosters</li></ul>
           <div class="actions">
-            <a class="play" href="https://play.google.com/store/apps/details?id=com.shazaib.tripletilegarden"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4c0 .9 1 1.5 1.8 1l11.3-7.2c.7-.4.7-1.5 0-2L8.8 3.8C8 3.300 7 3.900 7 4.800Z"/></svg>Get it on Google Play</a>
+            <a class="button play" href="https://play.google.com/store/apps/details?id=com.shazaib.tripletilegarden"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4c0 .9 1 1.500 1.8 1l11.3-7.2c.7-.4.7-1.5 0-2L8.800 3.8C8 3.3 7 3.9 7 4.8Z"/></svg>Get it on Google Play</a>
             <a class="policy" href="/triple-tile-garden-privacy/">Privacy policy<span class="sr-only"> for Triple Tile Garden</span></a>
           </div>
         </div>
-        <div class="shots">
-          <img src="assets/img/triple-tile-garden-1.webp" alt="A stacked tile puzzle above an empty seven-slot tray" width="600" height="1067" loading="lazy">
-          <img src="assets/img/triple-tile-garden-2.webp" alt="A leafy garden level with fruit and flower tiles" width="600" height="1067" loading="lazy">
-        </div>
       </div>
-    </section>
-
-    <section class="game blocky flip" id="blockyblock" aria-labelledby="blocky-title">
-      <div class="wrap game-grid">
-        <div class="game-copy">
+    </article>
+    <article class="feature game-blockyblock flip" id="blockyblock" data-game="blockyblock" aria-labelledby="blockyblock-title">
+      <div class="wrap feature-grid">
+        <div class="film">
+          <video muted loop playsinline preload="none" width="720" height="900" poster="assets/video/blockyblock.webp" data-src="assets/video/blockyblock.mp4" aria-label="BlockyBlock: Block Puzzle gameplay"></video>
+        </div>
+        <div class="feature-copy" data-reveal>
           <img class="app-icon" src="assets/img/blockyblock-icon.webp" alt="" width="320" height="320" loading="lazy">
-          <h2 id="blocky-title">BlockyBlock: Block Puzzle</h2>
+          <h2 id="blockyblock-title">BlockyBlock: Block Puzzle</h2>
           <p>Drag blocks, clear rows and columns, and beat your best score. Plays offline.</p>
+          <ul class="facts"><li>Plays offline</li><li>No sign-in</li><li>Six colour themes</li></ul>
           <div class="actions">
-            <a class="play" href="https://play.google.com/store/apps/details?id=com.shazaib.blockyblock"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4c0 .9 1 1.5 1.8 1l11.3-7.2c.7-.4.7-1.5 0-2L8.8 3.8C8 3.300 7 3.900 7 4.800Z"/></svg>Get it on Google Play</a>
+            <a class="button play" href="https://play.google.com/store/apps/details?id=com.shazaib.blockyblock"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4c0 .9 1 1.500 1.8 1l11.3-7.2c.7-.4.7-1.5 0-2L8.800 3.8C8 3.3 7 3.9 7 4.8Z"/></svg>Get it on Google Play</a>
             <a class="policy" href="/blockyblock-privacy/">Privacy policy<span class="sr-only"> for BlockyBlock</span></a>
           </div>
         </div>
-        <div class="shots">
-          <img src="assets/img/blockyblock-1.webp" alt="BlockyBlock board filled with gem blocks and three pieces to place" width="600" height="1067" loading="lazy">
-          <img src="assets/img/blockyblock-2.webp" alt="BlockyBlock home screen with a large green Play button" width="600" height="1067" loading="lazy">
-        </div>
       </div>
+    </article>
     </section>
 
-    <div class="soon">
-      <section class="soon-game shelf" id="block-shelf" aria-labelledby="shelf-title">
-        <div class="soon-copy">
-          <img class="app-icon" src="assets/img/block-shelf-icon.webp" alt="" width="320" height="320" loading="lazy">
-          <h2 id="shelf-title">Block Shelf</h2>
-          <p>Relaxing wooden puzzle: fill whole shelves to smash them. No timer, no stress.</p>
-          <div class="actions">
-            <strong class="status">Coming soon</strong>
-            <a class="policy" href="/blockshelf-privacy/">Privacy policy<span class="sr-only"> for Block Shelf</span></a>
-          </div>
+    <section class="soon" id="soon" aria-labelledby="soon-title">
+      <div class="wrap section-head" data-reveal>
+        <h2 id="soon-title">Next on the shelf</h2>
+        <p>Three more puzzle games are on the way.</p>
+      </div>
+      <ul class="wrap cards">
+        <li class="card game-block-shelf" id="block-shelf" data-reveal>
+          <div class="film">
+          <video muted loop playsinline preload="none" width="720" height="900" poster="assets/video/block-shelf.webp" data-src="assets/video/block-shelf.mp4" aria-label="Block Shelf gameplay"></video>
         </div>
-        <img class="peek" src="assets/img/block-shelf-1.webp" alt="Block Shelf wooden block board with three pieces to place" width="600" height="1334" loading="lazy">
-      </section>
+          <div class="card-copy">
+            <h3>Block Shelf</h3>
+            <p>Relaxing wooden puzzle: fill whole shelves to smash them. No timer, no stress.</p>
+            <ul class="facts"><li>200 shelf levels</li><li>Endless mode</li></ul>
+            <div class="actions"><strong class="status">Coming soon</strong><a class="policy" href="/blockshelf-privacy/">Privacy policy<span class="sr-only"> for Block Shelf</span></a></div>
+          </div>
+        </li>
+        <li class="card game-color-flow" id="color-flow" data-reveal>
+          <div class="film">
+          <video muted loop playsinline preload="none" width="720" height="900" poster="assets/video/color-flow.webp" data-src="assets/video/color-flow.mp4" aria-label="Color Flow gameplay"></video>
+        </div>
+          <div class="card-copy">
+            <h3>Color Flow</h3>
+            <p>Sort. Loop. Relax.</p>
+            
+            <div class="actions"><strong class="status">Coming soon</strong><a class="policy" href="/color-flow-privacy/">Privacy policy<span class="sr-only"> for Color Flow</span></a></div>
+          </div>
+        </li>
+        <li class="card game-ant-feast" id="ant-feast" data-reveal>
+          <div class="film">
+          <video muted loop playsinline preload="none" width="720" height="900" poster="assets/video/ant-feast.webp" data-src="assets/video/ant-feast.mp4" aria-label="Ant Feast gameplay"></video>
+        </div>
+          <div class="card-copy">
+            <h3>Ant Feast</h3>
+            <p>Tap the right buckets and help colorful ants reveal pixel food puzzles.</p>
+            <ul class="facts"><li>300+ food puzzles</li><li>Plays offline</li></ul>
+            <div class="actions"><strong class="status">Coming soon</strong><a class="policy" href="/antfeast-privacy/">Privacy policy<span class="sr-only"> for Ant Feast</span></a></div>
+          </div>
+        </li>
+      </ul>
+    </section>
 
-      <section class="soon-game flow" id="color-flow" aria-labelledby="flow-title">
-        <div class="soon-copy">
-          <img class="app-icon" src="assets/img/color-flow-icon.webp" alt="" width="320" height="320" loading="lazy">
-          <h2 id="flow-title">Color Flow</h2>
-          <p>Sort. Loop. Relax.</p>
-          <div class="actions">
-            <strong class="status">Coming soon</strong>
-            <a class="policy" href="/color-flow-privacy/">Privacy policy<span class="sr-only"> for Color Flow</span></a>
-          </div>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner" data-reveal>
+        <h2 id="contact-title">Questions, bugs or ideas?</h2>
+        <p>Send a message about any of the games. Include the game name so it is easy to help.</p>
+        <p class="email"><a href="mailto:info.shasar@gmail.com">info.shasar@gmail.com</a></p>
+        <div class="actions">
+          <a class="button primary" href="mailto:info.shasar@gmail.com">Write an email</a>
+          <button class="button ghost" type="button" data-copy="info.shasar@gmail.com" hidden>Copy address</button>
         </div>
-        <img class="peek" src="assets/img/color-flow-1.webp" alt="Color Flow level with coloured trucks on a looping conveyor" width="600" height="1067" loading="lazy">
-      </section>
-
-      <section class="soon-game ant" id="ant-feast" aria-labelledby="ant-title">
-        <div class="soon-copy">
-          <img class="app-icon" src="assets/img/ant-feast-icon.webp" alt="" width="320" height="320" loading="lazy">
-          <h2 id="ant-title">Ant Feast</h2>
-          <p>Tap the right buckets and help colorful ants reveal pixel food puzzles.</p>
-          <div class="actions">
-            <strong class="status">Coming soon</strong>
-            <a class="policy" href="/antfeast-privacy/">Privacy policy<span class="sr-only"> for Ant Feast</span></a>
-          </div>
-        </div>
-        <img class="peek" src="assets/img/ant-feast-1.webp" alt="Ant Feast level with a pixel cupcake being eaten above rows of coloured buckets" width="600" height="1066" loading="lazy">
-      </section>
-    </div>
+        <p class="copy-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
   </main>
 
   <footer>
     <div class="wrap foot-grid">
       <div>
-        <p class="foot-name">Shazaib Sarwar</p>
-        <p><a href="mailto:info.shasar@gmail.com">info.shasar@gmail.com</a></p>
+        <a class="brand" href="#top"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="26" height="26" rx="9" fill="#a47bff"/><rect x="34" y="4" width="26" height="26" rx="9" fill="#ff8cae"/><rect x="4" y="34" width="26" height="26" rx="9" fill="#4fd1a5"/><rect x="34" y="34" width="26" height="26" rx="9" fill="#5aa9ff"/></svg><span>Shazaib Sarwar</span></a>
+        <p>Mobile game developer.</p>
       </div>
       <nav aria-labelledby="policies-title">
         <h2 id="policies-title">Privacy policies</h2>
@@ -177,5 +226,6 @@
       <p>Google Play is a trademark of Google LLC.</p>
     </div>
   </footer>
+
 </body>
 </html>
